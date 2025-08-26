@@ -1,33 +1,27 @@
 ![Screenshot (8)](https://github.com/user-attachments/assets/2bb44b34-c6cd-43e4-a70f-6bf70e2ab8bf)
 
-# Blinkit Sales Anaysis Dashboard
+# Blinkit Sales Analysis Dashboard
 
+## Problem Statement  
 
-## Problem Statement
+- The Blinkit Sales Analysis project, developed in Power BI, delivers an **interactive dashboard** to assess sales performance across multiple dimensions.  
+- It enables **data-driven decision-making** by visualizing KPIs, spotting patterns, and uncovering actionable insights from Blinkit’s sales dataset.  
+- The dashboard equips stakeholders with a clear overview of sales activity, supporting **strategic planning and informed decisions**.  
 
-- The Blinkit Sales Analysis Power BI project aims to provide an insightful and interactive dashboard for analyzing sales performance across various dimensions. ​
+---
 
+## Steps Taken  
 
-- This project will facilitate data-driven decision-making by visualizing key metrics, identifying trends, and uncovering actionable insights within Blinkit's sales data.​
+- **Step 1:** Import the CSV dataset into Power BI Desktop.  
+- **Step 2:** In Power Query Editor, enable *column distribution*, *column quality*, and *column profile* for data validation.  
+- **Step 3:** Clean and transform data to ensure accuracy.  
+- **Step 4:** Define relevant KPIs as per business requirements.  
+- **Step 5:** Build an interactive Power BI dashboard with slicers and visuals.  
+- **Step 6:** Create a metrics table for dynamic interaction.  
 
-- The project will empower stakeholders with valuable insights into sales performance, enabling informed decision-making and strategic planning.​
+### Example DAX Expression for Metrics 
 
-
-### Steps followed 
-
-- Step 1 : Load data into Power BI Desktop, dataset is a csv file.
-- Step 2 : Open power query editor & in view tab under Data preview section, check "column distribution", "column quality" & "column profile" options.
-- Step 3 : Extract, clean, and transform data from various sources to ensure accuracy and consistency.​
-
-- Step 4 : Generate useful and insightful KPIs according to the business requirement.​
-
-- Step 5 : Build the Power BI dashboard with interactive features and visualizations based on the defined requirements.
-
-- step 6 : Create a matrics to insert a proper slicer for whole dashboard that includes all KPIs, charts and many more
-
-for creating new matrix following DAX expression was written;
-      
-       Metrics = {
+Metrics = {
     ("Total Sales", NAMEOF('BlinkIT Grocery Data'[Total Sales]), 0),
     ("Avg Sales", NAMEOF('BlinkIT Grocery Data'[Avg Sales]), 1),
     ("Avg Rating", NAMEOF('BlinkIT Grocery Data'[Avg Rating]), 2),
