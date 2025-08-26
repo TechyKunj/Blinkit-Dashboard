@@ -1,3 +1,5 @@
+![Screenshot (8)](https://github.com/user-attachments/assets/2bb44b34-c6cd-43e4-a70f-6bf70e2ab8bf)
+
 # Blinkit Sales Anaysis Dashboard
 
 
